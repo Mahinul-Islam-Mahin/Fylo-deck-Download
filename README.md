@@ -262,7 +262,7 @@ For Any Type of Help or Report. [Discord](https://discord.gg/CykHx9GeAj), [websi
 
 ## Other Project
 
- You can Visit Our Website [Fylo Ai](https://fyloai.web.app/), [FyloTV](https://fylotv.web.app/0
+ You can Visit Our Website [Fylo Ai](https://fyloai.web.app/), [FyloTV](https://fylotv.web.app/)
 ---
 
 ## Changelog
