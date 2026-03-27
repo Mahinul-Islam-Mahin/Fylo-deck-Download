@@ -258,11 +258,11 @@ A powerful LAN-based virtual Stream Deck system. Use your phone as a customizabl
 ---
 
 ## Troubleshooting
-For Any Type of Help or Report. (Discord)[https://discord.gg/CykHx9GeAj], (website)[https://fylodeck.web.app], (Report Here)[https://forms.gle/gKa2mHRSDig7rBKr8]
+For Any Type of Help or Report. [Discord](https://discord.gg/CykHx9GeAj), [website](https://fylodeck.web.app), [Report Here](https://forms.gle/gKa2mHRSDig7rBKr8)
 
 ## Other Project
 
- You can Visit Our Website (Fylo Ai)[https://fyloai.web.app/], (FyloTV)[https://fylotv.web.app/]
+ You can Visit Our Website [Fylo Ai](https://fyloai.web.app/), [FyloTV](https://fylotv.web.app/0
 ---
 
 ## Changelog
