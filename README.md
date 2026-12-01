@@ -1,6 +1,6 @@
 # Fylo Deck
 
-A powerful LAN-based virtual Stream Deck system. Use your phone as a customizable controller for your PC over your local network — no cloud required.
+A powerful LAN-based virtual Stream Deck system. Use your phone as a customizable controller for your PC over your local network no cloud required.
 
 ## Features Overview
 
